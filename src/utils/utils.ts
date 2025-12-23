@@ -2,13 +2,6 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 
-type Team = {
-  name: string;
-  role: string;
-  avatar: string;
-  linkedIn: string;
-};
-
 type Metadata = {
   title: string;
   subtitle?: string;
@@ -19,6 +12,14 @@ type Metadata = {
   tag?: string;
   team: Team[];
   link?: string;
+  techStack?: { name: string; icon?: string }[];
+};
+
+type Team = {
+  name: string;
+  role: string;
+  avatar: string;
+  linkedIn: string;
 };
 
 import { notFound } from "next/navigation";
@@ -49,6 +50,7 @@ function readMDXFile(filePath: string) {
     tag: data.tag || [],
     team: data.team || [],
     link: data.link || "",
+    techStack: data.techStack || [],
   };
 
   return { metadata, content };

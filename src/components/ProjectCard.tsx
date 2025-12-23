@@ -45,7 +45,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
       {/* Header Row with Title and Links */}
       <Row
         fillWidth
-        horizontal="space-between"
+        horizontal="between"
         vertical="center"
         paddingX="s"
         className={styles.headerRow}
