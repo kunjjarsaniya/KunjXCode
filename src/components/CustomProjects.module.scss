@@ -1,0 +1,78 @@
+.projectCard {
+    transition: transform 0.2s ease-in-out;
+}
+
+.projectCard:hover {
+    transform: translateY(-2px);
+}
+
+.headerRow {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--neutral-alpha-weak);
+    margin-bottom: 8px;
+}
+
+.imageContainer {
+    border-radius: var(--radius-l);
+    overflow: hidden;
+    position: relative;
+}
+
+.imageWrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    /* 16:9 aspect ratio */
+}
+
+.techTag {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    background: var(--neutral-alpha-weak);
+    border: 1px solid var(--neutral-alpha-medium);
+    color: var(--neutral-on-background-medium);
+    transition: all 0.2s ease;
+}
+
+.techTag:hover {
+    background: var(--neutral-alpha-medium);
+    border-color: var(--neutral-alpha-strong);
+}
+
+.techIcon {
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+}
+
+.statusDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--brand-solid-strong);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.workingDot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #10b981;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
